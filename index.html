@@ -4,13 +4,14 @@
     <title>Verfügbarkeit | Gaffel Kölsch</title>
     <meta charset="UTF-8" name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
-    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <!-- Leaflet 1.9.4 -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
-    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.css"/>
-
-    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.Default.css"/>
-    <script src="https://unpkg.com/leaflet.markercluster/dist/leaflet.markercluster.js"></script>
+    <!-- Leaflet MarkerCluster 1.5.3 -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"/>
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 
     <style>
     @font-face {
@@ -452,7 +453,7 @@
         (async () => {
         try {
             
-            const res = await fetch("https://raw.githubusercontent.com/gaf-luis/map_data/refs/heads/main/test_gaffel_map_data%20(19).json");
+            const res = await fetch("https://raw.githubusercontent.com/gaf-luis/map_data/refs/heads/main/test_gaffel_map_data%20(16).json");
             console.log("status", res.status, res.ok);
             const locations = await res.json();
                     
